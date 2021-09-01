@@ -3,7 +3,7 @@ Mit der Datei [Start Ethereum Network](https://github.com/majuritz/private_geth_
 ***
 **Accounts Node 1:**
 
-Account 1:
+Account 1:  
 Adresse: "0x76b5883615783a317d682ab637a9615ff9db8344"
 Passwort: rap_acc1
 
