@@ -8,9 +8,6 @@ Mit der Datei [Start Ethereum Network](https://github.com/majuritz/private_geth_
 
 http://localhost:8085
 
-
-
-
 **Weitere Befehle für die JS Konsole:**
 
 `geth attach C:/Users/rapado/AppData/Local/Ethereum/PrivateChain/geth.ipc`
