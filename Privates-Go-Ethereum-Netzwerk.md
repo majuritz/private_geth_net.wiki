@@ -1,9 +1,9 @@
 Nach der Installation von Geth, können die Nodes im Netzwerk erstellt werden. Dafür wird die [Genesis Datei](https://github.com/majuritz/private_geth_net/blob/e3dca70b05c15321d89afa307626ce76417f09fa/main/genesis.json) verwendet.
 
-Node 1 läuft auf Port 8085 und wird mit folgendem Befehl erstellt:
+Node 1 läuft auf Port 8085 und wird mit folgendem Befehl erstellt:  
 `geth --http --http.port "8085" --datadir C:/Users/rapado/AppData/Local/Ethereum/PrivateChain init C:/Users/rapado/AppData/Local/Ethereum/genesis.json`
 
-Node 2 läuft auf Port 8086 und wird mit folgendem Befehl erstellt:
+Node 2 läuft auf Port 8086 und wird mit folgendem Befehl erstellt:  
 `geth --http --http.port "8085" --datadir C:/Users/rapado/AppData/Local/Ethereum/PrivateChain2 init C:/Users/rapado/Desktop/private_geth_net main/genesis.json`
 
 Mit der Datei [Start Ethereum Network](https://github.com/majuritz/private_geth_net/blob/afd6c9f3a44e372cfa1f231b73e0fbc66fb1efa7/main/Start%20Ethereum%20Network.cmd) kann das Netzwerk gestartet werden. Daraufhin öffnen sich vier Konsolen. Für die beiden Nodes wird jeweils eine Geth und eine JS Konsole geöffnet.
