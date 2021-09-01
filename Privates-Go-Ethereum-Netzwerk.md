@@ -7,7 +7,8 @@ Adresse: http://localhost:8085
 
 
 
-Weitere Befehle für die JS Konsole:
+**Weitere Befehle für die JS Konsole:**
+
 `geth attach C:/Users/rapado/AppData/Local/Ethereum/PrivateChain/geth.ipc`
 
 `geth attach ipc:\\.\pipe\geth.ipc`
