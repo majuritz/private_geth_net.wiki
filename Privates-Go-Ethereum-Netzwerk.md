@@ -6,7 +6,7 @@ Node 1 läuft auf Port 8085 und wird mit folgendem Befehl erstellt:
 Node 2 läuft auf Port 8086 und wird mit folgendem Befehl erstellt:  
 `geth --http --http.port "8085" --datadir C:/Users/rapado/AppData/Local/Ethereum/PrivateChain2 init C:/Users/rapado/Desktop/private_geth_net main/genesis.json`
 
-Über die static-nodes.json können die beiden Nodes verknüpft werden.
+Über die static-nodes.json können die beiden Nodes verknüpft werden. Anschließend können in beiden Nodes (mehrere) Accounts erstellt werden.
 
 Mit der Datei [Start Ethereum Network](https://github.com/majuritz/private_geth_net/blob/afd6c9f3a44e372cfa1f231b73e0fbc66fb1efa7/main/Start%20Ethereum%20Network.cmd) kann das Netzwerk gestartet werden. Daraufhin öffnen sich vier Konsolen. Für die beiden Nodes wird jeweils eine Geth und eine JS Konsole geöffnet.
 
