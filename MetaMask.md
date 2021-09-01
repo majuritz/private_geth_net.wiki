@@ -7,10 +7,12 @@ Zusätzlich wurde der "Account 1" (0x76b5883615783a317d682ab637a9615ff9db8344) a
 ***
 
 **Passwort:**
+
 Rapado?!9
 
 ***
 
 **Backup Schlüssel:**
+
 property monitor depth shield rabbit win tooth soccer blind wise wolf inform
 
