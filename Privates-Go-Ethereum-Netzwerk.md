@@ -1,6 +1,23 @@
 Mit der Datei [Start Ethereum Network](https://github.com/majuritz/private_geth_net/blob/afd6c9f3a44e372cfa1f231b73e0fbc66fb1efa7/main/Start%20Ethereum%20Network.cmd) kann das Netzwerk gestartet werden.
 
 ***
+**Accounts Node 1:**
+
+Account 1:
+Adresse: "0x76b5883615783a317d682ab637a9615ff9db8344"
+Passwort: rap_acc1
+
+Account 3:
+Adresse: "0xadEAC10DA700B1A89e03B77dF9E4772511bcC6c0"
+Passwort: rap_acc3
+
+**Accounts Node 2:**
+
+Account 2:
+Adresse: "0x1ba4331869f3e90cb4345c94846f8a6b0cf69516"
+Passwort: rap_acc2
+
+***
 
 **Chain ID:**
 
